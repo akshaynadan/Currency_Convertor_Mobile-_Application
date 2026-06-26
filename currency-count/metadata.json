@@ -1,0 +1,6 @@
+{
+  "name": "Currency Count",
+  "description": "Currency converter with live updates of all major world currencies and historical exchange rate charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
